@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>Klin Engineers</title>
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="icon" href="image/klin logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- 
+  SECTION: NAVIGATION BAR
+  Company: Klin Engineers
+  Features: Sticky, Responsive, Semantic HTML, Pure CSS Mobile Toggle, Smooth Transitions
+-->
+<header class="sticky top-0 z-50 w-full border-b border-slate-100 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between p-4 md:px-6 lg:px-8">
+      
+      <!-- BRAND LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group transition-transform duration-200 active:scale-95" aria-label="Klin Engineers Home">
+        <!-- SVG Geometric Engineering Logo Icon -->
+        <svg class="h-9 w-9 text-blue-600 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Structural Beam Base Line -->
+          <path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <!-- Blueprint Grid / Vertical Column -->
+          <path d="M6 4V20" stroke="#64748B" stroke-width="2" stroke-dasharray="2 2"/>
+          <path d="M9 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Geometric Structural 'K' Bracing -->
+          <path d="M9 12L16 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 11.5L17 20" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Innovation Accent Dot -->
+          <circle cx="16" cy="5" r="1.5" fill="#3B82F6"/>
+        </svg>
+        <!-- Company Typography -->
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          KLIN <span class="font-medium text-slate-500">ENGINEERS</span>
+        </span>
+      </a>
+  
+      <!-- RESPONSIVE MOBILE TOGGLE (Checkbox Hack for Pure HTML/CSS functionality) -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden" />
+      <label for="menu-toggle" class="relative z-50 block cursor-pointer p-2 md:hidden" aria-label="Toggle Navigation Menu">
+        <div class="space-y-1.5">
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:translate-y-2 peer-checked:rotate-45"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:opacity-0"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:-translate-y-2 peer-checked:-rotate-45"></span>
+        </div>
+      </label>
+  
+      <!-- NAVIGATION LINKS -->
+      <!-- 
+        The 'peer-checked' utilities handle opening/closing the mobile menu smoothly 
+        without requiring JavaScript.
+      -->
+      <nav class="absolute left-0 top-full z-40 hidden w-full border-b border-slate-100 bg-white p-6 shadow-xl transition-all duration-300 peer-checked:block md:static md:z-auto md:block md:w-auto md:border-none md:bg-transparent md:p-0 md:shadow-none">
+        <ul class="flex flex-col gap-5 font-medium tracking-wide text-slate-900 md:flex-row md:items-center md:gap-8 lg:gap-10">
+          
+          <!-- Active Link (Home) -->
+          <li>
+            <a href="index.html" class="relative block py-1 text-sm text-blue-600 transition-colors duration-200 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-blue-600" aria-current="page">
+              Home    
+            </a>
+          </li>
+          
+          <!-- Standard Links -->
+          <li>
+            <a href="about.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="services.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Services
+            </a>
+          </li>
+          <li>
+            <a href="projects.html#projects" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Projects
+            </a>
+          </li>
+          <li>
+            <a href="policy.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Policies
+            </a>
+          </li>
+          
+          <!-- Call To Action Link (Contact) -->
+          <li class="pt-2 md:pt-0">
+            <a href="contact.html" class="block rounded bg-slate-900 px-5 py-2.5 text-center text-sm font-semibold text-white transition-all duration-200 hover:bg-blue-600 hover:shadow-lg hover:shadow-blue-600/20 active:scale-95">
+              Contact Us
+            </a>
+          </li>
+  
+        </ul>
+      </nav>
+  
+    </div>
+  </header>
+<main>
+
+    <!-- 
+  SECTION: ABOUT PAGE HERO
+  Company: Klin Engineers
+  Height: 45vh (45% of vertical viewport length)
+  Width: 100% full-width
+  Design: Text left-aligned, balanced content width, integrated dual actions
+-->
+<section class="relative w-full h-[45vh] min-h-[380px] bg-slate-900 overflow-hidden flex items-center">
+  
+    <!-- CLASSY RESIDENTIAL HOME BACKGROUND
+         Using a premium, modern architectural residential design from Unsplash.
+         'object-cover' forces standard cover aspect-ratio; 'object-center' locks layout orientation.
+    -->
+    <img 
+      src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80" 
+      alt="Premium modern luxury residential estate engineered by Klin Engineers" 
+      class="absolute inset-0 w-full h-full object-cover object-center transform scale-100"
+    />
+  
+    <!-- GRADIENT BLEND OVERLAY
+         A subtle slate-to-navy translucent mask that increases contrast on the left 
+         side to ensure crisp readability while maintaining a vibrant image on the right.
+    -->
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-900/60 to-transparent z-10"></div>
+  
+    <!-- HERO CORE CONTENT FRAME -->
+    <div class="relative mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8 z-20">
+      <div class="max-w-2xl space-y-6">
+        
+        <!-- Operational Section Tag -->
+        <span class="text-xs font-mono uppercase tracking-[0.3em] text-blue-400 block">Corporate Profile</span>
+  
+        <!-- Brand Identity Headline -->
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-none uppercase">
+          Shaping Premium <br class="hidden sm:inline" />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-slate-100">Living Spaces.</span>
+        </h1>
+  
+        <!-- Short Authoritative Description -->
+        <p class="text-sm sm:text-base text-slate-300 font-medium leading-relaxed max-w-lg">
+          At Klin Engineers, we blend structural integrity with high-end architectural innovation. From landmark commercial developments to bespoke master-planned luxury residences, our execution transforms vision into pristine physical forms.
+        </p>
+  
+        <!-- CALL TO ACTION BUTTON PAIR -->
+        <div class="pt-2 flex flex-wrap items-center gap-4">
+          
+          <!-- Primary Action: Explore Our Projects -->
+          <a href="projects.html" class="group flex items-center gap-2 rounded-none bg-blue-600 px-6 py-3 text-xs font-mono tracking-wider uppercase font-bold text-white transition-all duration-300 hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-600/20 active:scale-95">
+            <span>Explore Our Projects</span>
+            <svg class="h-3 w-3 transform transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+  
+          <!-- Secondary Action: Engage Us -->
+          <a href="contact.html" class="rounded-none border border-white/20 bg-white/5 backdrop-blur-sm px-6 py-3 text-xs font-mono tracking-wider uppercase font-bold text-white transition-all duration-300 hover:bg-white hover:text-slate-950 hover:border-white active:scale-95">
+            Engage Us
+          </a>
+  
+        </div>
+  
+      </div>
+    </div>
+  
+    <!-- Technical Structural Base Accent Line -->
+    <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-slate-900 to-red-600 z-20 opacity-80"></div>
+  </section>
+    <!-- 
+  SECTION: ABOUT US - CORPORATE CAPABILITY & EXTENDED VISUALS
+  Company: Klin Engineers
+  Layout: Two-column grid (Mobile-first stacked -> Desktop side-by-side)
+  Features: Extruded breakout layout image, dual-action navigation framework
+-->
+<section class="relative w-full bg-white pt-20 pb-24 lg:pt-28 lg:pb-36 overflow-visible">
+  
+    <!-- Subtle structural guideline border running vertically on the left edge for design depth -->
+    <div class="absolute left-4 sm:left-8 lg:left-16 top-0 h-full w-px bg-slate-100 pointer-events-none"></div>
+  
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        
+        <!-- LEFT COLUMN: CONTENT ENGINE (Spans 6 Columns) -->
+        <div class="lg:col-span-6 space-y-6 pl-2 sm:pl-4 lg:pl-6">
+          
+          <!-- Small Section Label with Engineering Icon -->
+          <div class="flex items-center gap-2 text-blue-600">
+            <!-- Compass/Drafting Icon Vector -->
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <circle cx="12" cy="11" r="3"/>
+            </svg>
+            <span class="text-xs font-mono uppercase tracking-[0.2em] font-bold">Structural Foundation</span>
+          </div>
+  
+          <!-- Large Bold Heading -->
+          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight uppercase">
+            Precision Engineering. <br/>
+            Uncompromised Execution.
+          </h2>
+  
+          <!-- Short Descriptive Paragraphs -->
+          <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-medium">
+            <p>
+              Klin Engineers operates at the intersection of complex mathematics, technical innovation, and heavy physical execution. For decades, we have partnered with public and private sectors to design, project-manage, and construct industrial energy infrastructure capable of driving regional economies forward.
+            </p>
+            <p class="text-slate-500">
+              Headquartered in Enugu, our footprint expands across deep technical fields. We manage project life cycles from structural site analyses to downstream oil and gas infrastructure development with total procedural integrity.
+            </p>
+          </div>
+  
+          <!-- DUAL CALL TO ACTION NAVIGATION BUTTONS -->
+          <div class="pt-4 flex flex-wrap items-center gap-4">
+            
+            <!-- Mission Route -->
+            <a href="#statement" class="group flex items-center gap-2 rounded-none border-2 border-slate-900 px-5 py-3 text-xs font-mono tracking-wider uppercase font-bold text-slate-900 transition-all duration-300 hover:bg-slate-900 hover:text-white">
+              <span>Our Mission</span>
+              <i class="fas fa-bullseye text-[10px] opacity-70 group-hover:scale-110 transition-transform"></i>
+            </a>
+  
+            <!-- Vision Route -->
+            <a href="#statement" class="group flex items-center gap-2 rounded-none border border-slate-200 bg-slate-50 px-5 py-3 text-xs font-mono tracking-wider uppercase font-bold text-slate-600 transition-all duration-300 hover:bg-slate-100 hover:text-slate-900">
+              <span>Our Vision</span>
+              <i class="fas fa-eye text-[10px] opacity-70 group-hover:scale-110 transition-transform"></i>
+            </a>
+  
+          </div>
+  
+        </div>
+  
+        <!-- RIGHT COLUMN: EXTENDED REFINERY SHOWCASE IMAGE (Spans 6 Columns) -->
+        <!-- 
+          Using relative placement constraints and lg:-mb-24 to push the visual weight 
+          directly past the baseline of this parent section container.
+        -->
+        <div class="lg:col-span-6 w-full relative pt-6 lg:pt-0">
+          
+          <!-- Technical Backing Grid Grid Markings to match the blueprint motif -->
+          <div class="absolute -top-4 -right-4 w-32 h-32 border-r border-t border-slate-200/80 pointer-events-none hidden lg:block"></div>
+          
+          <!-- Breakout Image Box -->
+          <div class="relative w-full overflow-hidden rounded-none shadow-2xl shadow-slate-950/20 z-20 lg:-mb-24 transform transition-transform duration-500 hover:scale-[1.01]">
+            <img 
+              src="https://images.unsplash.com/photo-1782760794099-dc5a50bd55a6?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+              alt="High-fidelity industrial petrochemical refinery complex constructed by Klin Engineers" 
+              class="aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] w-full object-cover object-center"
+            />
+            
+            <!-- Steel Overlay Gradient Frame -->
+            <div class="absolute inset-0 ring-1 ring-inset ring-black/10 pointer-events-none"></div>
+          </div>
+  
+          <!-- Engineering Scale Label placed directly under the extruded visual element -->
+          <div class="absolute -bottom-32 right-0 hidden lg:block font-mono text-[9px] text-slate-400 tracking-widest select-none">
+            SEC_REF_PRJ // CROSS_SECTION_TRUE
+          </div>
+  
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+<!-- 
+  SECTION: MISSION, VISION & FUTURISTIC VALUES
+  Company: Klin Engineers
+  Layout: Symmetrical split structural grid with neon-blueprint engineering borders.
+  Theme: Tech-forward, high-contrast corporate architecture.
+-->
+<section 
+    id="statement"
+    class="relative w-full bg-slate-700 py-24 lg:py-36 overflow-hidden">
+  
+    <!-- FUTURISTIC AMBIENCE EFFECTS -->
+    <!-- Subtle cybernetic alignment line extending horizontally across the frame -->
+    <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/30 to-transparent pointer-events-none"></div>
+    <!-- Deep peripheral quantum glow to inject sophisticated futuristic atmosphere -->
+    <div class="absolute right-0 top-1/2 -translate-y-1/2 h-[500px] w-[500px] rounded-full bg-blue-600/5 blur-[150px] pointer-events-none"></div>
+    <div class="absolute left-10 bottom-0 h-96 w-96 rounded-full bg-red-600/5 blur-[130px] pointer-events-none"></div>
+  
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      
+      <!-- SUBTLE FLOATING SECTION IDENTIFIER -->
+      <div class="mb-16 text-center lg:text-left space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.4em] text-blue-500 block">Core Mandate // Ideals</span>
+        <h3 class="text-xl font-bold tracking-tight text-white font-mono uppercase opacity-40">Klin Operational Pillars</h3>
+      </div>
+  
+      <!-- MAIN INTERLOCKING GRID -->
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
+        
+        <!-- CARD 1: THE MISSION FRAME -->
+        <div class="relative group p-8 lg:p-12 bg-slate-900/40 border border-slate-900 backdrop-blur-md transition-all duration-500 hover:border-blue-500/30 hover:bg-slate-900/60">
+          
+          <!-- Futuristic Geometric Bracket Corner Accents -->
+          <span class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-slate-800 transition-colors group-hover:border-blue-500/60"></span>
+          <span class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-slate-800 transition-colors group-hover:border-blue-500/60"></span>
+          
+          <!-- Technical Labeling Indicator -->
+          <div class="absolute top-4 right-6 font-mono text-[10px] text-slate-600 tracking-widest group-hover:text-blue-500/50 transition-colors">
+            OBJ // 01_MISSION
+          </div>
+  
+          <!-- Pillar Header with Floating Icon Indicator -->
+          <div class="flex items-center gap-4 mb-6">
+            <div class="flex h-12 w-12 items-center justify-center bg-blue-950/50 border border-blue-500/20 text-blue-400 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
+              <i class="fas fa-chart-network text-lg"></i>
+            </div>
+            <h4 class="text-2xl font-black tracking-wider text-white uppercase">Our Mission</h4>
+          </div>
+  
+          <!-- Statement Copy -->
+          <p class="text-base text-slate-300 leading-relaxed font-medium">
+            To engineer enduring industrial, structural, and civil solutions by seamlessly fusing advanced mathematical precision with reliable technical craftsmanship. We dedicate our multi-disciplinary capabilities to executing high-stakes infrastructure safely, transparently, and with total procedural excellence—empowering communities and transforming blueprints into resilient realities.
+          </p>
+        </div>
+  
+        <!-- CARD 2: THE VISION FRAME -->
+        <div class="relative group p-8 lg:p-12 bg-slate-900/40 border border-slate-900 backdrop-blur-md transition-all duration-500 hover:border-red-500/30 hover:bg-slate-900/60">
+          
+          <!-- Futuristic Geometric Bracket Corner Accents -->
+          <span class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-slate-800 transition-colors group-hover:border-red-500/60"></span>
+          <span class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-slate-800 transition-colors group-hover:border-red-500/60"></span>
+  
+          <!-- Technical Labeling Indicator -->
+          <div class="absolute top-4 right-6 font-mono text-[10px] text-slate-600 tracking-widest group-hover:text-red-500/50 transition-colors">
+            TARGET // 02_VISION
+          </div>
+  
+          <!-- Pillar Header with Floating Icon Indicator -->
+          <div class="flex items-center gap-4 mb-6">
+            <div class="flex h-12 w-12 items-center justify-center bg-red-950/30 border border-red-500/20 text-red-400 shadow-[0_0_15px_rgba(239,68,68,0.1)]">
+              <i class="fas fa-rocket-launch text-lg"></i>
+            </div>
+            <h4 class="text-2xl font-black tracking-wider text-white uppercase">Our Vision</h4>
+          </div>
+  
+          <!-- Statement Copy -->
+          <p class="text-base text-slate-300 leading-relaxed font-medium">
+            To redefine the global architecture of heavy engineering by pioneering automated technical systems, smart structural designs, and carbon-optimized infrastructure configurations. At <span class="text-white font-semibold">Klin Engineers</span>, we look past the immediate horizon, establishing our team as the definitive authority in transforming industrial execution for a digitized, high-performance future.
+          </p>
+        </div>
+  
+      </div>
+  
+      <!-- TECHNICAL SUBFOOTER GRID DECORATION -->
+      <div class="mt-16 pt-6 border-t border-slate-900/80 flex justify-between items-center text-[10px] font-mono text-slate-600 tracking-widest uppercase">
+        <span>System Integration: Verified</span>
+        <span class="hidden sm:inline">Klin Engineering Group // Global Core Alpha</span>
+        <span>Scale [100%]</span>
+      </div>
+  
+    </div>
+  </section>
+
+</main>
+
+<!-- 
+  SECTION: STICKY FOOTER
+  Company: Klin Engineers
+  Features: Bottom-anchored sticky design, Font Awesome implementation, High-contrast layout
+-->
+<footer class="w-full bg-slate-950 text-slate-400 border-t border-slate-900/60 py-12 mt-auto">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        
+        <!-- LEFT SIDE: BRAND SPECIFICATION -->
+        <div class="space-y-2">
+          <div class="flex items-center gap-3">
+            <!-- Small variant of our core geometric logo vector for continuity -->
+            <svg class="h-6 w-6 text-blue-500" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 12L16 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12.5 11.5L17 20" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span class="text-base font-black tracking-wider text-white uppercase">
+              KLIN <span class="font-light text-slate-400">ENGINEERS</span>
+            </span>
+          </div>
+          <p class="text-xs font-mono tracking-widest uppercase text-slate-500">
+            Engineering the Future // Preserving the Integrity
+          </p>
+        </div>
+  
+        <!-- MIDDLE/RIGHT: SOCIAL MEDIA LINKS (Font Awesome Integration) -->
+        <!-- 
+          Ensure you have included the Font Awesome CDN Link in your global <head> 
+          e.g., <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.x.x/css/all.min.css">
+        -->
+        <div class="flex flex-wrap items-center gap-4">
+          
+          <!-- LinkedIn -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-blue-500 hover:bg-blue-500 hover:text-white" aria-label="Klin Engineers LinkedIn Profile">
+            <i class="fab fa-linkedin-in text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- X (formerly Twitter) -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-slate-200 hover:bg-white hover:text-slate-950" aria-label="Klin Engineers X Profile">
+            <i class="fab fa-x-twitter text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- Instagram -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-pink-500 hover:bg-gradient-to-tr hover:from-yellow-500 hover:via-pink-500 hover:to-purple-600 hover:text-white" aria-label="Klin Engineers Instagram Portfolio">
+            <i class="fab fa-instagram text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- Facebook -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-blue-600 hover:bg-blue-600 hover:text-white" aria-label="Klin Engineers Facebook Page">
+            <i class="fab fa-facebook-f text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- YouTube -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-red-600 hover:bg-red-600 hover:text-white" aria-label="Klin Engineers YouTube Channel">
+            <i class="fab fa-youtube text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+        </div>
+      </div>
+  
+      <!-- LOWER DECK: COPYRIGHT & FOOTNOTE GRID -->
+      <div class="mt-8 pt-8 border-t border-slate-900 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs font-mono tracking-wide text-slate-600">
+        <p>
+          &copy; 2026 KLIN ENGINEERS. ALL RIGHTS RESERVED.
+        </p>
+        <div class="flex gap-6">
+          <a href="policy.html" class="hover:text-blue-400 transition-colors duration-200">PRIVACY POLICY</a>
+          <a href="policy.html" class="hover:text-blue-400 transition-colors duration-200">TERMS OF EXECUTION</a>
+        </div>
+      </div>
+  
+    </div>
+  </footer>
+
+</body>
+</html>

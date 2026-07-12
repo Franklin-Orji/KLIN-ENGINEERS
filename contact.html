@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klin Engineers</title>
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="icon" href="image/klin logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- 
+  SECTION: NAVIGATION BAR
+  Company: Klin Engineers
+  Features: Sticky, Responsive, Semantic HTML, Pure CSS Mobile Toggle, Smooth Transitions
+-->
+<header class="sticky top-0 z-50 w-full border-b border-slate-100 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between p-4 md:px-6 lg:px-8">
+      
+      <!-- BRAND LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group transition-transform duration-200 active:scale-95" aria-label="Klin Engineers Home">
+        <!-- SVG Geometric Engineering Logo Icon -->
+        <svg class="h-9 w-9 text-blue-600 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Structural Beam Base Line -->
+          <path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <!-- Blueprint Grid / Vertical Column -->
+          <path d="M6 4V20" stroke="#64748B" stroke-width="2" stroke-dasharray="2 2"/>
+          <path d="M9 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Geometric Structural 'K' Bracing -->
+          <path d="M9 12L16 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 11.5L17 20" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Innovation Accent Dot -->
+          <circle cx="16" cy="5" r="1.5" fill="#3B82F6"/>
+        </svg>
+        <!-- Company Typography -->
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          KLIN <span class="font-medium text-slate-500">ENGINEERS</span>
+        </span>
+      </a>
+  
+      <!-- RESPONSIVE MOBILE TOGGLE (Checkbox Hack for Pure HTML/CSS functionality) -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden" />
+      <label for="menu-toggle" class="relative z-50 block cursor-pointer p-2 md:hidden" aria-label="Toggle Navigation Menu">
+        <div class="space-y-1.5">
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:translate-y-2 peer-checked:rotate-45"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:opacity-0"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:-translate-y-2 peer-checked:-rotate-45"></span>
+        </div>
+      </label>
+  
+      <!-- NAVIGATION LINKS -->
+      <!-- 
+        The 'peer-checked' utilities handle opening/closing the mobile menu smoothly 
+        without requiring JavaScript.
+      -->
+      <nav class="absolute left-0 top-full z-40 hidden w-full border-b border-slate-100 bg-white p-6 shadow-xl transition-all duration-300 peer-checked:block md:static md:z-auto md:block md:w-auto md:border-none md:bg-transparent md:p-0 md:shadow-none">
+        <ul class="flex flex-col gap-5 font-medium tracking-wide text-slate-900 md:flex-row md:items-center md:gap-8 lg:gap-10">
+          
+          <!-- Active Link (Home) -->
+          <li>
+            <a href="index.html" class="relative block py-1 text-sm text-blue-600 transition-colors duration-200 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-blue-600" aria-current="page">
+              Home    
+            </a>
+          </li>
+          
+          <!-- Standard Links -->
+          <li>
+            <a href="index.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="services.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Services
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Projects
+            </a>
+          </li>
+          <li>
+            <a href="policy.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Policies
+            </a>
+          </li>
+          
+          <!-- Call To Action Link (Contact) -->
+          <li class="pt-2 md:pt-0">
+            <a href="contact.html" class="block rounded bg-slate-900 px-5 py-2.5 text-center text-sm font-semibold text-white transition-all duration-200 hover:bg-blue-600 hover:shadow-lg hover:shadow-blue-600/20 active:scale-95">
+              Contact Us
+            </a>
+          </li>
+  
+        </ul>
+      </nav>
+  
+    </div>
+  </header>
+<main>
+
+<!-- 
+  SECTION: CONTACT PAGE HERO MAP (PINNED TO HOTEL PRESIDENTIAL)
+  Company: Klin Engineers
+  Location Focal Point: Hotel Presidential, Presidential Road, Independence Layout, Enugu
+  Height: 70vh (70% of vertical viewport length)
+  Width: 100% full-width
+  Design: Clean visual backdrop, no text overlay, optimal aspect ratio responsive canvas
+-->
+<section class="relative w-full h-[70vh] min-h-[450px] bg-slate-900 overflow-hidden">
+  
+    <!-- 
+      IMMERSIVE MAP CANVAS
+      Updated targeting coordinates specifically configured around Hotel Presidential, Enugu.
+      Grayscale and contrast adjustments are applied via Tailwind filters to ensure 
+      a professional engineering finish that pops into full color on user hover.
+    -->
+    <div class="w-full h-full group relative">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.7291417537336!2d7.509743775905096!3d6.441618024250275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1044a3aaa2d2695f%3A0x630e4e41c5b07535!2sHotel%20Presidential!5e0!3m2!1sen!2sng!4v1710000000000!5m2!1sen!2sng"
+        class="w-full h-full border-0 m-0 p-0 grayscale contrast-[1.15] brightness-[0.95] opacity-90 transition-all duration-700 ease-out group-hover:grayscale-0 group-hover:brightness-100 group-hover:opacity-100"
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Klin Engineers Operational Area - Presidential Road, Enugu">
+      </iframe>
+  
+      <!-- Technical Inner Overlay Border -->
+      <!-- Gives the map a framed look matching our engineering layout structural lines -->
+      <div class="absolute inset-0 pointer-events-none ring-1 ring-inset ring-slate-950/20"></div>
+      
+      <!-- Sophisticated Bottom Subtle Shadow Ambient Mask -->
+      <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-slate-950/10 to-transparent pointer-events-none"></div>
+    </div>
+  
+    <!-- Technical Base Accent Matrix Line -->
+    <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 via-slate-900 to-slate-400 z-20 opacity-80"></div>
+  
+  </section>
+
+<!-- 
+  SECTION: CORPORATE CONTACT INFORMATION CARDS
+  Company: Klin Engineers
+  Location: No 4 Presidential Road, Enugu
+  Colors: Navy Blue, Bold Red, Slate Gray, Pure White
+  Features: Modern asymmetrical hover elevations, clean hierarchy grid
+-->
+<section class="relative w-full bg-white py-20 lg:py-28 overflow-hidden">
+  
+    <!-- Subtle Background Texturing (Engineering Anchor Points) -->
+    <div class="absolute left-12 top-0 bottom-0 w-px bg-slate-100 pointer-events-none hidden xl:block"></div>
+    <div class="absolute right-12 top-0 bottom-0 w-px bg-slate-100 pointer-events-none hidden xl:block"></div>
+  
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 z-10">
+      
+      <!-- SECTION INTRODUCTION LABELS -->
+      <div class="mb-16 max-w-2xl">
+        <span class="text-xs font-mono uppercase tracking-[0.3em] text-red-600 block mb-3">Communication Registry</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight uppercase leading-none">
+          Connect with our <br/>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-blue-900 to-slate-700">Engineering Hub</span>
+        </h2>
+      </div>
+  
+      <!-- 4-COLUMN CONTACT CARD GRID -->
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        
+        <!-- CARD 1: PHYSICAL HEADQUARTERS -->
+        <div class="group relative bg-white border border-slate-200/70 p-8 flex flex-col justify-between transition-all duration-300 hover:border-red-500 hover:shadow-xl hover:shadow-slate-100">
+          <!-- Structural Top Bar Accent -->
+          <div class="absolute top-0 left-0 w-full h-1 bg-red-600 scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-left"></div>
+          
+          <div>
+            <!-- Icon Hub (Navy Blue Backdrop) -->
+            <div class="flex h-12 w-12 items-center justify-center bg-slate-950 text-white mb-6 transition-transform duration-300 group-hover:scale-105">
+              <i class="fas fa-map-marked-alt text-base"></i>
+            </div>
+            <h3 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-2">Corporate Address</h3>
+            <p class="text-base font-bold text-slate-900 leading-relaxed uppercase">
+              No 4 Presidential Road,<br/>
+              Opposite Hotel Presidential,<br/>
+              Enugu, Nigeria.
+            </p>
+          </div>
+          <div class="mt-6 font-mono text-[10px] text-slate-400">LOC_ID // ENU-HQ</div>
+        </div>
+  
+        <!-- CARD 2: VOICE CHANNELS -->
+        <div class="group relative bg-white border border-slate-200/70 p-8 flex flex-col justify-between transition-all duration-300 hover:border-blue-900 hover:shadow-xl hover:shadow-slate-100">
+          <div class="absolute top-0 left-0 w-full h-1 bg-blue-900 scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-left"></div>
+          
+          <div>
+            <div class="flex h-12 w-12 items-center justify-center bg-blue-900 text-white mb-6 transition-transform duration-300 group-hover:scale-105">
+              <i class="fas fa-phone-office text-base"></i>
+            </div>
+            <h3 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-2">Direct Lines</h3>
+            <p class="text-lg font-black text-slate-900 tracking-tight select-all">
+              +234 806 683 2282
+            </p>
+            <p class="text-xs text-slate-500 font-medium mt-1">Project Steering Inquiries</p>
+          </div>
+          <div class="mt-6 font-mono text-[10px] text-slate-400">COM_SYS // TELEPHONY</div>
+        </div>
+  
+        <!-- CARD 3: DIGITAL TRANSMISSION -->
+        <div class="group relative bg-white border border-slate-200/70 p-8 flex flex-col justify-between transition-all duration-300 hover:border-red-600 hover:shadow-xl hover:shadow-slate-100">
+          <div class="absolute top-0 left-0 w-full h-1 bg-red-600 scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-left"></div>
+          
+          <div>
+            <div class="flex h-12 w-12 items-center justify-center bg-red-600 text-white mb-6 transition-transform duration-300 group-hover:scale-105">
+              <i class="fas fa-envelope-open-text text-base"></i>
+            </div>
+            <h3 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-2">Digital Mailbox</h3>
+            <p class="text-base font-black text-slate-900 tracking-tight hover:text-red-600 transition-colors">
+              <a href="mailto:info@klinengineers.com">info@klinengineers.com</a>
+            </p>
+            <p class="text-xs text-slate-500 font-medium mt-1">Secure Blueprint Exchanges</p>
+          </div>
+          <div class="mt-6 font-mono text-[10px] text-slate-400">NET_DATA // KLINENGINEERS.COM</div>
+        </div>
+  
+        <!-- CARD 4: OPERATIONAL TIME -->
+        <div class="group relative bg-slate-950 p-8 flex flex-col justify-between transition-all duration-300 hover:shadow-2xl hover:shadow-blue-950/20">
+          <!-- Accent line permanently active for the master time block -->
+          <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-600 to-red-600"></div>
+          
+          <div>
+            <div class="flex h-12 w-12 items-center justify-center bg-white/10 text-white border border-white/10 backdrop-blur-sm mb-6 transition-transform duration-300 group-hover:rotate-6">
+              <i class="fas fa-clock text-base"></i>
+            </div>
+            <h3 class="text-sm font-mono uppercase tracking-wider text-slate-500 mb-2">Business Hours</h3>
+            
+            <div class="space-y-2 text-white font-medium">
+              <div>
+                <p class="text-xs font-mono text-blue-400 uppercase tracking-widest">HQ Office Hours</p>
+                <p class="text-sm font-bold">Mon - Fri: 9:00 AM - 5:00 PM</p>
+                <p class="text-[11px] text-slate-500 leading-none mt-0.5">*Observing statutory public holidays</p>
+              </div>
+              
+              <div class="pt-2 border-t border-slate-900">
+                <p class="text-xs font-mono text-red-400 uppercase tracking-widest">Digital Availability</p>
+                <p class="text-sm font-bold flex items-center gap-2">
+                  <span>Online 24/7/366</span>
+                  <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                  </span>
+                </p>
+              </div>
+            </div>
+          </div>
+  
+      </div>
+  
+    </div>
+  </section>
+
+  <!-- 
+  SECTION: PREMIUM INQUIRY & CONTACT PORTAL
+  Company: Klin Engineers
+  Layout: 2-Column Responsive Split Grid (Image Left / Form Right)
+  Palette: Navy Blue (slate-950/blue-900), Accent Red (red-600), Cool Gray, White
+-->
+<section class="relative w-full bg-slate-50 py-16 md:py-24 lg:py-32 overflow-hidden">
+  
+    <!-- Ambient Geometric Accents (Reflecting engineering design lines) -->
+    <div class="absolute right-0 top-1/4 w-96 h-96 bg-blue-900/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute left-1/3 bottom-0 w-80 h-80 bg-red-600/5 rounded-full blur-3xl pointer-events-none"></div>
+  
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-16 items-stretch">
+        
+        <!-- COLUMN 1: VISUAL BRAND ANCHOR (45% Width on Desktop) -->
+        <div class="relative lg:col-span-5 min-h-[400px] lg:min-h-full rounded-none overflow-hidden group shadow-2xl shadow-slate-950/10 flex flex-col justify-between p-8 md:p-12">
+          
+          <!-- High-Quality Corporate Infrastructure Image Layer -->
+          <div class="absolute inset-0 z-0">
+            <img 
+              src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80" 
+              alt="Modern luxury corporate engineering development project" 
+              class="w-full h-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-105"
+            />
+            <!-- Complex Brand Gradient Mask Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-blue-950/40 mix-blend-multiply"></div>
+          </div>
+  
+          <!-- Upper Architectural Frame Accent (Red Geometric Accent Line) -->
+          <div class="relative z-10 self-start">
+            <div class="h-1 w-12 bg-red-600 mb-4"></div>
+            <span class="text-xs font-mono uppercase tracking-[0.3em] text-red-500 block">Klin Infrastructure</span>
+          </div>
+  
+          <!-- Lower Content Metadata Overlay -->
+          <div class="relative z-10 text-white mt-auto pt-24">
+            <h3 class="text-2xl font-black uppercase tracking-tight mb-3 leading-tight">
+              Executing Precision <br/>
+              Across Civil Horizons
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed max-w-sm">
+              Submit your structural blueprints, structural metrics, or scheduling requests. Our administrative steering desk will process your dispatch within 24 operational hours.
+            </p>
+            
+            <!-- Technical Matrix Tag -->
+            <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between font-mono text-[10px] text-slate-400">
+              <span>SYS_REF // PRJ-INTAKE</span>
+              <span>06.4416° N, 07.5097° E</span>
+            </div>
+          </div>
+        </div>
+  
+        <!-- COLUMN 2: TECHNICAL INTAKE FORM (55% Width on Desktop) -->
+        <div class="lg:col-span-7 bg-white border border-slate-200/80 p-8 md:p-12 flex flex-col justify-center relative">
+          <!-- Top Laser Line Accent permanently active on form container -->
+          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-900 via-slate-950 to-red-600"></div>
+  
+          <div class="mb-8">
+            <h2 class="text-2xl font-black text-slate-900 uppercase tracking-tight mb-2">Project Dispatch Portal</h2>
+            <p class="text-sm text-slate-500">All information streams are handled securely in accordance with strict corporate data governance protocols.</p>
+          </div>
+  
+          <!-- SEMANTIC HTML5 FORM ELEMENT -->
+          <form action="#" method="POST" class="space-y-6">
+            
+            <!-- ROW 1: TWO-COLUMN LAYOUT ON TABLETS+ (Name & Email) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Full Name Input Group -->
+              <div class="flex flex-col">
+                <label for="full_name" class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2 font-semibold">Full Name <span class="text-red-600">*</span></label>
+                <div class="relative">
+                  <input 
+                    type="text" 
+                    id="full_name" 
+                    name="full_name" 
+                    required
+                    placeholder="e.g. Chief Chinedu Okafor"
+                    class="w-full bg-slate-50 border border-slate-200 px-4 py-3.5 text-sm text-slate-900 rounded-none focus:outline-none focus:border-blue-900 focus:bg-white transition-all font-medium placeholder:text-slate-400"
+                  />
+                </div>
+              </div>
+  
+              <!-- Email Address Input Group -->
+              <div class="flex flex-col">
+                <label for="email_address" class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2 font-semibold">Email Address <span class="text-red-600">*</span></label>
+                <div class="relative">
+                  <input 
+                    type="email" 
+                    id="email_address" 
+                    name="email_address" 
+                    required
+                    placeholder="name@company.com"
+                    class="w-full bg-slate-50 border border-slate-200 px-4 py-3.5 text-sm text-slate-900 rounded-none focus:outline-none focus:border-blue-900 focus:bg-white transition-all font-medium placeholder:text-slate-400"
+                  />
+                </div>
+              </div>
+            </div>
+  
+            <!-- ROW 2: TWO-COLUMN LAYOUT ON TABLETS+ (Phone & Subject) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Phone Number Input Group -->
+              <div class="flex flex-col">
+                <label for="phone_number" class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2 font-semibold">Phone Number <span class="text-red-600">*</span></label>
+                <div class="relative">
+                  <input 
+                    type="tel" 
+                    id="phone_number" 
+                    name="phone_number" 
+                    required
+                    placeholder="+234 800 000 0000"
+                    class="w-full bg-slate-50 border border-slate-200 px-4 py-3.5 text-sm text-slate-900 rounded-none focus:outline-none focus:border-blue-900 focus:bg-white transition-all font-medium placeholder:text-slate-400"
+                  />
+                </div>
+              </div>
+  
+              <!-- Subject Line Input Group -->
+              <div class="flex flex-col">
+                <label for="subject" class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2 font-semibold">Inquiry Subject <span class="text-red-600">*</span></label>
+                <div class="relative">
+                  <input 
+                    type="text" 
+                    id="subject" 
+                    name="subject" 
+                    required
+                    placeholder="e.g. Infrastructure Tendering"
+                    class="w-full bg-slate-50 border border-slate-200 px-4 py-3.5 text-sm text-slate-900 rounded-none focus:outline-none focus:border-blue-900 focus:bg-white transition-all font-medium placeholder:text-slate-400"
+                  />
+                </div>
+              </div>
+            </div>
+  
+            <!-- ROW 3: FULL WIDTH MESSAGE AREA -->
+            <div class="flex flex-col">
+              <label for="message" class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2 font-semibold">Message Body <span class="text-red-600">*</span></label>
+              <div class="relative">
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  rows="5" 
+                  required
+                  placeholder="Outline project briefs, drainage constraints, or mapping specifications here..."
+                  class="w-full bg-slate-50 border border-slate-200 px-4 py-3.5 text-sm text-slate-900 rounded-none focus:outline-none focus:border-blue-900 focus:bg-white transition-all font-medium placeholder:text-slate-400 resize-none"
+                ></textarea>
+              </div>
+            </div>
+  
+            <!-- ROW 4: SUBMISSION BUTTON HUB -->
+            <div class="pt-2">
+              <button 
+                type="submit" 
+                class="relative group w-full sm:w-auto bg-slate-950 text-white font-mono text-xs uppercase tracking-[0.2em] px-8 py-4 overflow-hidden transition-all duration-300 hover:bg-blue-900 shadow-lg shadow-slate-950/10 active:scale-[0.98]"
+              >
+                <!-- Sliding Layer Background Accent -->
+                <div class="absolute inset-0 w-0 bg-gradient-to-r from-red-600 to-red-700 transition-all duration-300 ease-out group-hover:w-full z-0"></div>
+                
+                <!-- Content Label (Elevated above background sliding layers) -->
+                <span class="relative z-10 flex items-center justify-center gap-2">
+                  Send Message 
+                  <i class="fas fa-arrow-right text-[10px] transform transition-transform group-hover:translate-x-1"></i>
+                </span>
+              </button>
+            </div>
+  
+          </form>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+ </main>  
+ <!-- 
+  SECTION: STICKY FOOTER
+  Company: Klin Engineers
+  Features: Bottom-anchored sticky design, Font Awesome implementation, High-contrast layout
+-->
+<footer class="w-full bg-slate-950 text-slate-400 border-t border-slate-900/60 py-12 mt-auto">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        
+        <!-- LEFT SIDE: BRAND SPECIFICATION -->
+        <div class="space-y-2">
+          <div class="flex items-center gap-3">
+            <!-- Small variant of our core geometric logo vector for continuity -->
+            <svg class="h-6 w-6 text-blue-500" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 12L16 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12.5 11.5L17 20" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span class="text-base font-black tracking-wider text-white uppercase">
+              KLIN <span class="font-light text-slate-400">ENGINEERS</span>
+            </span>
+          </div>
+          <p class="text-xs font-mono tracking-widest uppercase text-slate-500">
+            Engineering the Future // Preserving the Integrity
+          </p>
+        </div>
+  
+        <!-- MIDDLE/RIGHT: SOCIAL MEDIA LINKS (Font Awesome Integration) -->
+        <!-- 
+          Ensure you have included the Font Awesome CDN Link in your global <head> 
+          e.g., <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.x.x/css/all.min.css">
+        -->
+        <div class="flex flex-wrap items-center gap-4">
+          
+          <!-- LinkedIn -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-blue-500 hover:bg-blue-500 hover:text-white" aria-label="Klin Engineers LinkedIn Profile">
+            <i class="fab fa-linkedin-in text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- X (formerly Twitter) -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-slate-200 hover:bg-white hover:text-slate-950" aria-label="Klin Engineers X Profile">
+            <i class="fab fa-x-twitter text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- Instagram -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-pink-500 hover:bg-gradient-to-tr hover:from-yellow-500 hover:via-pink-500 hover:to-purple-600 hover:text-white" aria-label="Klin Engineers Instagram Portfolio">
+            <i class="fab fa-instagram text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- Facebook -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-blue-600 hover:bg-blue-600 hover:text-white" aria-label="Klin Engineers Facebook Page">
+            <i class="fab fa-facebook-f text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+          <!-- YouTube -->
+          <a href="#" class="group flex h-10 w-10 items-center justify-center border border-slate-800 bg-slate-900/50 transition-all duration-300 hover:border-red-600 hover:bg-red-600 hover:text-white" aria-label="Klin Engineers YouTube Channel">
+            <i class="fab fa-youtube text-sm transition-transform duration-300 group-hover:scale-110"></i>
+          </a>
+  
+        </div>
+      </div>
+  
+      <!-- LOWER DECK: COPYRIGHT & FOOTNOTE GRID -->
+      <div class="mt-8 pt-8 border-t border-slate-900 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-xs font-mono tracking-wide text-slate-600">
+        <p>
+          &copy; 2026 KLIN ENGINEERS. ALL RIGHTS RESERVED.
+        </p>
+        <div class="flex gap-6">
+          <a href="policy.html" class="hover:text-blue-400 transition-colors duration-200">PRIVACY POLICY</a>
+          <a href="policy.html" class="hover:text-blue-400 transition-colors duration-200">TERMS OF EXECUTION</a>
+        </div>
+      </div>
+  
+    </div>
+  </footer> 
+</body>
+</html>

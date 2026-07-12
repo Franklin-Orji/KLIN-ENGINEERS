@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klin Engineers</title>
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="icon" href="image/klin logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- 
+  SECTION: NAVIGATION BAR
+  Company: Klin Engineers
+  Features: Sticky, Responsive, Semantic HTML, Pure CSS Mobile Toggle, Smooth Transitions
+-->
+<header class="sticky top-0 z-50 w-full border-b border-slate-100 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between p-4 md:px-6 lg:px-8">
+      
+      <!-- BRAND LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group transition-transform duration-200 active:scale-95" aria-label="Klin Engineers Home">
+        <!-- SVG Geometric Engineering Logo Icon -->
+        <svg class="h-9 w-9 text-blue-600 transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Structural Beam Base Line -->
+          <path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <!-- Blueprint Grid / Vertical Column -->
+          <path d="M6 4V20" stroke="#64748B" stroke-width="2" stroke-dasharray="2 2"/>
+          <path d="M9 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Geometric Structural 'K' Bracing -->
+          <path d="M9 12L16 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 11.5L17 20" stroke="#1E3A8A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Innovation Accent Dot -->
+          <circle cx="16" cy="5" r="1.5" fill="#3B82F6"/>
+        </svg>
+        <!-- Company Typography -->
+        <span class="text-xl font-extrabold tracking-tight text-slate-900">
+          KLIN <span class="font-medium text-slate-500">ENGINEERS</span>
+        </span>
+      </a>
+  
+      <!-- RESPONSIVE MOBILE TOGGLE (Checkbox Hack for Pure HTML/CSS functionality) -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden" />
+      <label for="menu-toggle" class="relative z-50 block cursor-pointer p-2 md:hidden" aria-label="Toggle Navigation Menu">
+        <div class="space-y-1.5">
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:translate-y-2 peer-checked:rotate-45"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:opacity-0"></span>
+          <span class="block h-0.5 w-6 bg-slate-900 transition-all duration-300 peer-checked:-translate-y-2 peer-checked:-rotate-45"></span>
+        </div>
+      </label>
+  
+      <!-- NAVIGATION LINKS -->
+      <!-- 
+        The 'peer-checked' utilities handle opening/closing the mobile menu smoothly 
+        without requiring JavaScript.
+      -->
+      <nav class="absolute left-0 top-full z-40 hidden w-full border-b border-slate-100 bg-white p-6 shadow-xl transition-all duration-300 peer-checked:block md:static md:z-auto md:block md:w-auto md:border-none md:bg-transparent md:p-0 md:shadow-none">
+        <ul class="flex flex-col gap-5 font-medium tracking-wide text-slate-900 md:flex-row md:items-center md:gap-8 lg:gap-10">
+          
+          <!-- Active Link (Home) -->
+          <li>
+            <a href="index.html" class="relative block py-1 text-sm  transition-colors duration-200  hover:text-blue-600  after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition- all">
+              Home    
+            </a>
+          </li>
+          
+          <!-- Standard Links -->
+          <li>
+            <a href="about.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="services.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Services
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Projects
+            </a>
+          </li>
+          <li>
+            <a href="policy.html" class="relative block py-1 text-sm transition-colors duration-200 hover:text-blue-600 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full">
+              Policies
+            </a>
+          </li>
+          
+          <!-- Call To Action Link (Contact) -->
+          <li class="pt-2 md:pt-0">
+            <a href="contact.html" class="block rounded bg-slate-900 px-5 py-2.5 text-center text-sm font-semibold text-white transition-all duration-200 hover:bg-blue-600 hover:shadow-lg hover:shadow-blue-600/20 active:scale-95">
+              Contact Us
+            </a>
+          </li>
+  
+        </ul>
+      </nav>
+  
+    </div>
+    
+  </header>
+<main>
+
+    <!-- 
+  SECTION: POLICY PAGE HERO
+  Company: Klin Engineers
+  Height: 30vh (Compact, professional overhead profile)
+  Width: 100% full-width
+  Design: Centered technical typography with minimalist brand accentuation
+-->
+<section class="relative w-full h-[30vh] min-h-[240px] bg-slate-950 flex items-center justify-center overflow-hidden">
+  
+    <!-- FUTURISTIC AMBIENT DEPTH -->
+    <!-- Subtle blue industrial glow in the center background -->
+    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-72 w-72 rounded-full bg-blue-600/10 blur-[80px] pointer-events-none"></div>
+    
+    <!-- FINE BLUEPRINT TECH LAYOUT LINES -->
+    <div class="absolute inset-y-0 left-6 sm:left-12 lg:left-24 w-px bg-slate-900/50 pointer-events-none"></div>
+    <div class="absolute inset-y-0 right-6 sm:right-12 lg:right-24 w-px bg-slate-900/50 pointer-events-none"></div>
+    <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-slate-800 to-transparent pointer-events-none"></div>
+  
+    <!-- HERO CONTENT BLOCK -->
+    <div class="relative mx-auto max-w-4xl w-full px-4 text-center z-10 space-y-4">
+      
+      <!-- Operational Classification Tag -->
+      <div class="flex items-center justify-center gap-2 text-red-500">
+        <span class="text-[10px] font-mono uppercase tracking-[0.4em] font-bold">Klin Corporate Standard</span>
+      </div>
+  
+      <!-- Main Section Title -->
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight uppercase leading-none">
+        Policies & Terms
+      </h1>
+  
+      <!-- Short Editorial Sub-line -->
+      <p class="text-xs sm:text-sm text-slate-400 font-mono tracking-wide max-w-md mx-auto uppercase">
+        Legal governance, contractual transparency, and operational compliance frameworks.
+      </p>
+  
+    </div>
+  
+    <!-- TECHNICAL SOLID BRAND LINE BAR -->
+    <!-- A permanent brand anchor blending red and navy to close out the section -->
+    <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-red-600 via-blue-900 to-slate-950 z-20"></div>
+  </section>
+
+
+    <!-- 
+  SECTION: CORPORATE POLICIES & LEGAL GOVERNANCE MATRIX
+  Company: Klin Engineers
+  Layout: Vertical Stacked Semantic Sections with Technical Blueprint Details
+  Palette: Navy Blue (slate-950/blue-900), Accent Red (red-600), Cool Gray, White
+-->
+<section class="relative w-full bg-white py-16 md:py-24 lg:py-32 overflow-hidden">
+  
+    <!-- Subtle Architectural Alignment Grids -->
+    <div class="absolute left-8 top-0 bottom-0 w-px bg-slate-100 pointer-events-none hidden lg:block"></div>
+    <div class="absolute right-8 top-0 bottom-0 w-px bg-slate-100 pointer-events-none hidden lg:block"></div>
+  
+    <div class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 z-10">
+      
+      <!-- SECTION HEADER -->
+      <div class="mb-16 border-b border-slate-100 pb-8 relative">
+        <!-- Accent Line over header -->
+        <div class="absolute top-0 left-0 w-16 h-1 bg-red-600"></div>
+        <span class="text-xs font-mono uppercase tracking-[0.3em] text-red-600 block mb-3 pt-4">Regulatory & Compliance Framework</span>
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight uppercase">
+          Legal Governance <br/>& <span class="text-blue-900">Protocols</span>
+        </h1>
+        <p class="text-sm font-mono text-slate-400 mt-4 uppercase tracking-wider">
+          Document Ref: KE-POL-2026-V1 // Effective: July 2026
+        </p>
+      </div>
+  
+      <!-- LEGAL TEXT CONTAINERS -->
+      <div class="space-y-12">
+        
+        <!-- POLICY MODULE 1: PROFESSIONAL LIABILITY & INDEMNITY -->
+        <article class="relative bg-slate-50 border border-slate-200/60 p-8 md:p-10 transition-all duration-300 hover:border-blue-900 hover:bg-white hover:shadow-xl hover:shadow-slate-100/50">
+          <div class="flex flex-col md:flex-row md:items-start gap-6">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center bg-blue-900 text-white font-mono text-xs font-bold">01</div>
+            <div class="space-y-4">
+              <h2 class="text-xl font-black text-slate-900 uppercase tracking-tight">1. Professional Liability & Engineering Disclaimer</h2>
+              <div class="text-slate-600 text-sm leading-relaxed space-y-3 font-medium">
+                <p>
+                  All engineering designs, structural calculations, blueprints, feasibility models, and technical specifications rendered by Klin Engineers are prepared in dynamic accordance with rigorous international engineering criteria, local structural mandates, and specific contractual guidelines. 
+                </p>
+                <p>
+                  Technical calculations and project recommendations represent expert professional determinations based upon physical field assessments, geological surveys, and client data metrics available at the time of execution. Klin Engineers assumes no structural or regulatory liability for modifications, architectural deviations, or structural loads introduced to a project site outside of our explicit, signed engineering sign-offs.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Absolute technical stamp tracking on card corner -->
+          <span class="absolute bottom-3 right-4 font-mono text-[9px] text-slate-300 tracking-widest hidden sm:inline">REG_DISC // LIAB_01</span>
+        </article>
+  
+  
+        <!-- POLICY MODULE 2: HEALTH, SAFETY & ENVIRONMENTAL (HSE) -->
+        <article class="relative bg-slate-50 border border-slate-200/60 p-8 md:p-10 transition-all duration-300 hover:border-red-600 hover:bg-white hover:shadow-xl hover:shadow-slate-100/50">
+          <div class="flex flex-col md:flex-row md:items-start gap-6">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center bg-red-600 text-white font-mono text-xs font-bold">02</div>
+            <div class="space-y-4">
+              <h2 class="text-xl font-black text-slate-900 uppercase tracking-tight">2. Health, Safety & Environmental (HSE) Policy Statement</h2>
+              <div class="text-slate-600 text-sm leading-relaxed space-y-3 font-medium">
+                <p>
+                  Klin Engineers operates under a strict, uncompromised Zero-Incident Mandate. We maintain a profound statutory commitment to protecting the physical well-being of our heavy machinery operators, civil surveyors, construction engineers, and the broader communities adjacent to active project zones.
+                </p>
+                <p>
+                  Our structural protocols require continuous adherence to PPE specifications, systematic heavy plant safety checks, dynamic drainage/erosion controls, and immediate hazard containment procedures. Simultaneously, we engineer systems that optimize environmental impact, mitigate local ecological displacement, and enforce sustainable waste/runoff management practices across all civil installations.
+                </p>
+              </div>
+            </div>
+          </div>
+          <span class="absolute bottom-3 right-4 font-mono text-[9px] text-slate-300 tracking-widest hidden sm:inline">HSE_PROT // SAFE_02</span>
+        </article>
+  
+  
+        <!-- POLICY MODULE 3: INTELLECTUAL PROPERTY & BLUEPRINT PRIVACY -->
+        <article class="relative bg-slate-50 border border-slate-200/60 p-8 md:p-10 transition-all duration-300 hover:border-blue-900 hover:bg-white hover:shadow-xl hover:shadow-slate-100/50">
+          <div class="flex flex-col md:flex-row md:items-start gap-6">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center bg-slate-950 text-white font-mono text-xs font-bold">03</div>
+            <div class="space-y-4">
+              <h2 class="text-xl font-black text-slate-900 uppercase tracking-tight">3. Intellectual Property Rights & Data Governance</h2>
+              <div class="text-slate-600 text-sm leading-relaxed space-y-3 font-medium">
+                <p>
+                  All structural calculations, original architectural configurations, mathematical algorithms, 3D CAD models, software frameworks, and system blueprints generated during project life cycles remain the proprietary Intellectual Property of Klin Engineers, unless explicitly reassigned or transferred via verified bilateral contracts.
+                </p>
+                <p>
+                  Client project briefs, spatial documentation, survey inputs, and proprietary logistical timelines shared with our data portals are processed under strict privacy constraints. No technical materials, engineering schemes, or data frameworks will be disclosed to unauthorized third-party operators without formal administrative authorization or legal mandate.
+                </p>
+              </div>
+            </div>
+          </div>
+          <span class="absolute bottom-3 right-4 font-mono text-[9px] text-slate-300 tracking-widest hidden sm:inline">IPR_LOCK // DATA_03</span>
+        </article>
+  
+  
+        <!-- POLICY MODULE 4: TENDERING, COMPLIANCE & ETHICS -->
+        <article class="relative bg-slate-50 border border-slate-200/60 p-8 md:p-10 transition-all duration-300 hover:border-red-600 hover:bg-white hover:shadow-xl hover:shadow-slate-100/50">
+          <div class="flex flex-col md:flex-row md:items-start gap-6">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center bg-red-600 text-white font-mono text-xs font-bold">04</div>
+            <div class="space-y-4">
+              <h2 class="text-xl font-black text-slate-900 uppercase tracking-tight">4. Procurement Ethics & Anti-Corruption Compliance</h2>
+              <div class="text-slate-600 text-sm leading-relaxed space-y-3 font-medium">
+                <p>
+                  Klin Engineers performs all corporate procurement, sub-contracting loops, public infrastructure tendering, and private project fulfillment loops with absolute ethical transparency. We strictly prohibit any form of corporate malfeasance, bribery, collusive pricing schemes, or anti-competitive practices across our supply chain.
+                </p>
+                <p>
+                  Material acquisitions and structural asset procurement undergo standardized quality checks to confirm compliance with global durability definitions. Any breach of corporate governance or ethical protocols by employees, suppliers, or sub-contractors initiates immediate termination of active operational parameters and administrative review.
+                </p>
+              </div>
+            </div>
+          </div>
+          <span class="absolute bottom-3 right-4 font-mono text-[9px] text-slate-300 tracking-widest hidden sm:inline">ETH_COMP // GOV_04</span>
+        </article>
+  
+        <!-- POLICY MODULE 5: TERMS OF EXECUTION -->
+      <article class="relative bg-slate-50 border border-slate-200/60 p-8 md:p-10 transition-all duration-300 hover:border-blue-900 hover:bg-white hover:shadow-xl hover:shadow-slate-100/50">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center bg-blue-950 text-white font-mono text-xs font-bold">05</div>
+          <div class="space-y-4">
+            <h2 class="text-xl font-black text-slate-900 uppercase tracking-tight">5. Terms of Execution & Project Delivery</h2>
+            <div class="text-slate-600 text-sm leading-relaxed space-y-3 font-medium">
+              <p>
+                Project mobilization and field deployment commence strictly upon the ratification of formal contractual covenants and the clearance of initial structural milestones. All physical deliverables, civil adjustments, and infrastructure configurations are executed within the defined scope, engineering tolerances, and timeline metrics established in the project charter.
+              </p>
+              <p>
+                Klin Engineers maintains strict control over engineering timelines; however, standard execution buffers are dynamically adjusted in the event of force majeure, extreme ecological or drainage constraints, material supply chain variations, or client-initiated blueprint updates. Any deviation from the original contract parameters will initiate a formal Change Order procedure, requiring written administrative authorization from both parties before execution resumes.
+              </p>
+            </div>
+          </div>
+        </div>
+        <span class="absolute bottom-3 right-4 font-mono text-[9px] text-slate-300 tracking-widest hidden sm:inline">EXEC_TERM // PRJ_05</span>
+      </article>
+
+      </div>
+  
+      <!-- BOTTOM FORMAL CLOSE -->
+      <div class="mt-16 pt-8 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-slate-400 uppercase tracking-widest">
+        <span>Corporate Legal Panel // Certified</span>
+        <span>Klin Engineers Group Ltd</span>
+      </div>
+  
+    </div>
+  </section>
+  </main>
+</body>
+</html>
